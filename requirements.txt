@@ -1,0 +1,4 @@
+steamlit
+pandas
+networkx
+plotly
